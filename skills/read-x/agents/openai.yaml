@@ -1,0 +1,4 @@
+interface:
+  display_name: "Read X"
+  short_description: "Read public X posts, threads and Articles"
+  default_prompt: "Use $read-x to summarize this public X link and cite the original post."

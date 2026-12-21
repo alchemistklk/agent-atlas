@@ -1,0 +1,13 @@
+{
+  "name": "agent-atlas",
+  "version": "0.1.0",
+  "description": "Find a tool by task, try its CLI, or install a standalone Agent Skill.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "repository": "github:alchemistklk/agent-atlas",
+  "engines": { "node": ">=20" },
+  "bin": { "agent-atlas": "bin/atlas.mjs" },
+  "files": ["bin", "catalog.json", "skills", "docs", "llms.txt"],
+  "scripts": { "test": "node --test" }
+}

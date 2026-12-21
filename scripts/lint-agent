@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+node --check bin/atlas.mjs
+node --check skills/read-x/scripts/read-x.mjs
+node --test

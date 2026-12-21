@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "read-x",
+      "category": "research",
+      "title": "Read a public X post, thread or Article",
+      "titleZh": "读取 X 推文、串文、长文章与回复",
+      "keywords": ["X", "Twitter", "tweet", "article", "thread", "replies", "FxTwitter", "Markdown", "推特", "推文", "长文", "评论", "回复", "收藏数"],
+      "skill": "skills/read-x/SKILL.md",
+      "cli": "skills/read-x/scripts/read-x.mjs",
+      "guide": "docs/read-x.md",
+      "runtime": "Node.js >=20",
+      "input": "One public x.com or twitter.com status URL or decimal post ID",
+      "output": ["markdown", "json"],
+      "example": ["read-x", "https://x.com/dotey/status/2134778081307173318", "--json"],
+      "access": {"network":["api.fxtwitter.com"],"credentials":false,"writes":false},
+      "limits": "Public posts only. Replies are one page. Metrics are snapshots. No keyword search or posting."
+    }
+  ]
+}
